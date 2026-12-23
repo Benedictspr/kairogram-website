@@ -327,22 +327,11 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (_) {}
   }, 12000);
 
-  // Attach download listener to all APK links
-  document.querySelectorAll('a[href*="KairoGram.apk"]').forEach(btn => {
+  // Attach download listener to all APK & Windows EXE links
+  document.querySelectorAll('a[href*="KairoGram.apk"], a[href*="KairoGramSetup.exe"]').forEach(btn => {
     btn.addEventListener('click', (e) => {
-      const source = btn.id || btn.className || 'apk_download';
+      const source = btn.id || btn.className || 'app_download';
       recordDownload(source);
-    });
-  });
-
-  // Track Web App launch in GA4
-  document.querySelectorAll('a[href*="kariogram-web.onrender.com"]').forEach(link => {
-    link.addEventListener('click', () => {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'web_app_launch', {
-          destination_url: 'https://kariogram-web.onrender.com'
-        });
-      }
     });
   });
 

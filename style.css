@@ -1569,3 +1569,47 @@ footer {
     justify-content: center;
   }
 }
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+  align-items: center;
+}
+
+.store-badges-center {
+  justify-content: center;
+  margin-top: 1.4rem;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(246, 244, 241, 0.9);
+  font-size: 0.78rem;
+  line-height: 1.15;
+}
+
+.store-badge span {
+  display: flex;
+  flex-direction: column;
+}
+
+.store-badge strong {
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.store-badge small {
+  font-size: 0.66rem;
+  opacity: 0.65;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+

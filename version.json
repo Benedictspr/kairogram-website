@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "download_url": "https://kairogram.vercel.app/downloads/KairoGramSetup.exe",
+  "release_notes": "Initial Windows Desktop release with in-app silent auto-updater.",
+  "sha256": "10fab1b1186269484f6c7470d4a83fbd3d42deff28f9103592653592d7caeb0e"
+}
