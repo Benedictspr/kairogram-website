@@ -1286,11 +1286,18 @@ footer {
 /* ==========================================================================
    13. FLOATING ACTION WIDGET
    ========================================================================== */
-.floating-widget {
+.floating-widgets {
   position: fixed;
   bottom: 24px;
   right: 24px;
   z-index: 70;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.floating-widget {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -1304,6 +1311,12 @@ footer {
   font-weight: 700;
   cursor: pointer;
   transition: transform .35s var(--ease), background .35s var(--ease);
+}
+
+.floating-widget-win {
+  background: var(--coral);
+  color: #fff;
+  border-color: transparent;
 }
 
 .floating-widget:hover {
@@ -1614,11 +1627,12 @@ footer {
 }
 
 .whats-new-card {
-  background: var(--card, #141923);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 1.5rem;
   padding: 2.25rem;
-  color: #f6f4f1;
+  color: var(--ink);
+  box-shadow: 0 10px 30px rgba(13, 17, 23, 0.05);
 }
 
 .whats-new-head {
@@ -1633,13 +1647,13 @@ footer {
 .whats-new-head h2 {
   margin: 0 0 0.4rem 0;
   font-size: clamp(1.5rem, 2.5vw, 2.1rem);
-  color: #f6f4f1;
+  color: var(--ink);
 }
 
 .whats-new-meta {
   margin: 0;
   font-size: 0.86rem;
-  color: rgba(246, 244, 241, 0.65);
+  color: var(--mute);
 }
 
 .whats-new-list {
@@ -1656,7 +1670,7 @@ footer {
   padding-left: 1.25rem;
   font-size: 0.92rem;
   line-height: 1.55;
-  color: rgba(246, 244, 241, 0.88);
+  color: var(--ink-2);
 }
 
 .whats-new-list li::before {
@@ -1667,10 +1681,11 @@ footer {
   width: 6px;
   height: 6px;
   border-radius: 999px;
-  background: var(--coral, #ff6b4a);
+  background: var(--coral);
 }
 
-.btn-win {
+.btn-win,
+.btn-android {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
@@ -1684,13 +1699,14 @@ footer {
 }
 
 .desktop-media-card {
-  background: var(--card, #141923);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 1.25rem;
   padding: 1.1rem;
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
+  box-shadow: 0 10px 30px rgba(13, 17, 23, 0.05);
 }
 
 .desktop-media-label {
@@ -1700,7 +1716,7 @@ footer {
   align-items: center;
   gap: 0.5rem;
   font-size: 0.82rem;
-  color: rgba(246, 244, 241, 0.72);
+  color: var(--mute);
 }
 
 .desktop-video,
@@ -1710,7 +1726,7 @@ footer {
   object-fit: cover;
   border-radius: 0.85rem;
   background: #0b0e14;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line);
 }
 
 .desktop-features-grid {
@@ -1721,11 +1737,12 @@ footer {
 }
 
 .df-card {
-  background: var(--card, #141923);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 1.15rem;
   padding: 1.4rem;
-  color: #f6f4f1;
+  color: var(--ink);
+  box-shadow: 0 8px 24px rgba(13, 17, 23, 0.04);
 }
 
 .df-tag {
@@ -1734,26 +1751,26 @@ footer {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--coral, #ff6b4a);
+  color: var(--coral);
   margin-bottom: 0.55rem;
 }
 
 .df-card h4 {
   margin: 0 0 0.5rem 0;
   font-size: 1.05rem;
-  color: #f6f4f1;
+  color: var(--ink);
 }
 
 .df-card p {
   margin: 0;
   font-size: 0.88rem;
   line-height: 1.55;
-  color: rgba(246, 244, 241, 0.75);
+  color: var(--mute);
 }
 
 .desktop-cta-bar {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 1.15rem;
   padding: 1.25rem 1.5rem;
   display: flex;
@@ -1761,18 +1778,20 @@ footer {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  color: #f6f4f1;
+  color: var(--ink);
+  box-shadow: 0 8px 24px rgba(13, 17, 23, 0.04);
 }
 
 .desktop-cta-bar strong {
   display: block;
   font-size: 0.98rem;
   margin-bottom: 0.2rem;
+  color: var(--ink);
 }
 
 .desktop-cta-bar span {
   font-size: 0.82rem;
-  color: rgba(246, 244, 241, 0.68);
+  color: var(--mute);
 }
 
 .churches-grid {
@@ -1787,17 +1806,18 @@ footer {
   gap: 1rem;
   padding: 1.15rem 1.25rem;
   border-radius: 1rem;
-  background: var(--card, #141923);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  color: #f6f4f1;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  box-shadow: 0 6px 20px rgba(13, 17, 23, 0.04);
 }
 
 .church-emblem {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: rgba(255, 107, 74, 0.12);
-  color: var(--coral, #ff6b4a);
+  background: rgba(255, 74, 43, 0.1);
+  color: var(--coral);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1807,12 +1827,12 @@ footer {
 .church-card h4 {
   margin: 0 0 0.2rem 0;
   font-size: 0.98rem;
-  color: #f6f4f1;
+  color: var(--ink);
 }
 
 .church-card span {
   font-size: 0.78rem;
-  color: rgba(246, 244, 241, 0.65);
+  color: var(--mute);
 }
 
 .testimonials-grid {
@@ -1822,15 +1842,16 @@ footer {
 }
 
 .tcard {
-  background: var(--card, #141923);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 1.25rem;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 1.15rem;
-  color: #f6f4f1;
+  color: var(--ink);
+  box-shadow: 0 8px 24px rgba(13, 17, 23, 0.04);
 }
 
 .tbadge {
@@ -1844,31 +1865,31 @@ footer {
 }
 
 .tbadge-win {
-  background: rgba(56, 189, 248, 0.14);
-  color: #7dd3fc;
+  background: rgba(2, 132, 199, 0.12);
+  color: #0369a1;
 }
 
 .tbadge-apk {
-  background: rgba(52, 211, 153, 0.14);
-  color: #6ee7b7;
+  background: rgba(5, 150, 105, 0.12);
+  color: #047857;
 }
 
 .tquote {
   margin: 0;
   font-size: 0.92rem;
   line-height: 1.6;
-  color: rgba(246, 244, 241, 0.86);
+  color: var(--ink-2);
 }
 
 .tauthor strong {
   display: block;
   font-size: 0.92rem;
-  color: #f6f4f1;
+  color: var(--ink);
 }
 
 .tauthor span {
   font-size: 0.78rem;
-  color: rgba(246, 244, 241, 0.6);
+  color: var(--mute);
 }
 
 
