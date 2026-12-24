@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download_url": "https://kairogram.vercel.app/downloads/KairoGramSetup.exe",
-  "release_notes": "Initial Windows Desktop release with in-app silent auto-updater.",
-  "sha256": "10fab1b1186269484f6c7470d4a83fbd3d42deff28f9103592653592d7caeb0e"
+  "release_notes": "Cleaned up Content Studio with working Bible verse insertion & exports, and added 6 app languages (English, Spanish, Chinese, French, Italian, Brazilian Portuguese).",
+  "sha256": "5ac8f3b7ff003540cb29ec9bf9e22641f19181776e635bd2a07f5bb9999069c5"
 }
