@@ -1,6 +1,15 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "released_at": "2026-12-24T08:42:25Z",
+  "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGramSetup.exe",
-  "release_notes": "Frameless desktop window with in-app minimize/maximize/close controls and background console window removed.",
-  "sha256": "7da028a58e5fa218f78e3f4dfa5b6d9b8370fd545bacbbce53e9e25728ce9a45"
+  "release_notes": "Mandatory 3-day update policy, in-app What's New preview, frameless window controls, 6 app languages, and improved Content Studio.",
+  "changelog": [
+    "Mandatory 3-day update window: older desktop versions automatically prompt and require updating after 3 days.",
+    "In-app \"What's New\" preview so you can see all upcoming changes before clicking Update Now.",
+    "Frameless desktop window with built-in minimize, maximize, and close buttons (no background console window).",
+    "6 app interface languages: English, Spanish, Chinese, French, Italian, and Brazilian Portuguese.",
+    "Cleaned up Content Studio with working Bible verse insertion and .txt / Print / PDF / Email exports."
+  ],
+  "sha256": "7f4b36f665d68568102db6d8e9ffd80e62ef4c34f92c2fa12b0466475131c5a7"
 }
