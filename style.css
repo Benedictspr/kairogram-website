@@ -1670,4 +1670,206 @@ footer {
   background: var(--coral, #ff6b4a);
 }
 
+.btn-win {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.desktop-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.desktop-media-card {
+  background: var(--card, #141923);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.desktop-media-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: rgba(246, 244, 241, 0.72);
+}
+
+.desktop-video,
+.desktop-screenshot {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.85rem;
+  background: #0b0e14;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.desktop-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.75rem;
+}
+
+.df-card {
+  background: var(--card, #141923);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.15rem;
+  padding: 1.4rem;
+  color: #f6f4f1;
+}
+
+.df-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--coral, #ff6b4a);
+  margin-bottom: 0.55rem;
+}
+
+.df-card h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.05rem;
+  color: #f6f4f1;
+}
+
+.df-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(246, 244, 241, 0.75);
+}
+
+.desktop-cta-bar {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.15rem;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #f6f4f1;
+}
+
+.desktop-cta-bar strong {
+  display: block;
+  font-size: 0.98rem;
+  margin-bottom: 0.2rem;
+}
+
+.desktop-cta-bar span {
+  font-size: 0.82rem;
+  color: rgba(246, 244, 241, 0.68);
+}
+
+.churches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.church-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--card, #141923);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f6f4f1;
+}
+
+.church-emblem {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(255, 107, 74, 0.12);
+  color: var(--coral, #ff6b4a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.church-card h4 {
+  margin: 0 0 0.2rem 0;
+  font-size: 0.98rem;
+  color: #f6f4f1;
+}
+
+.church-card span {
+  font-size: 0.78rem;
+  color: rgba(246, 244, 241, 0.65);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.25rem;
+}
+
+.tcard {
+  background: var(--card, #141923);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+  color: #f6f4f1;
+}
+
+.tbadge {
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+}
+
+.tbadge-win {
+  background: rgba(56, 189, 248, 0.14);
+  color: #7dd3fc;
+}
+
+.tbadge-apk {
+  background: rgba(52, 211, 153, 0.14);
+  color: #6ee7b7;
+}
+
+.tquote {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(246, 244, 241, 0.86);
+}
+
+.tauthor strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #f6f4f1;
+}
+
+.tauthor span {
+  font-size: 0.78rem;
+  color: rgba(246, 244, 241, 0.6);
+}
+
+
 
