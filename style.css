@@ -1805,45 +1805,41 @@ footer {
   color: var(--mute);
 }
 
-.churches-grid {
+.churches-logo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 1rem;
 }
 
-.church-card {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 1.15rem 1.25rem;
-  border-radius: 1rem;
+.church-logo-tile {
   background: var(--card);
   border: 1px solid var(--line);
-  color: var(--ink);
-  box-shadow: 0 6px 20px rgba(13, 17, 23, 0.04);
-}
-
-.church-emblem {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: rgba(255, 74, 43, 0.1);
-  color: var(--coral);
+  border-radius: 1rem;
+  height: 92px;
+  padding: 14px 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
+  box-shadow: 0 6px 20px rgba(13, 17, 23, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.church-card h4 {
-  margin: 0 0 0.2rem 0;
-  font-size: 0.98rem;
-  color: var(--ink);
+.church-logo-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(13, 17, 23, 0.08);
 }
 
-.church-card span {
-  font-size: 0.78rem;
-  color: var(--mute);
+.church-logo-tile-dark {
+  background: var(--ink);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.church-logo-tile img {
+  max-width: 100%;
+  max-height: 60px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
 
 .testimonials-grid {
