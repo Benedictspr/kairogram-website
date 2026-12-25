@@ -1,14 +1,16 @@
 {
-  "version": "2.2",
-  "version_code": 4,
-  "released_at": "2026-12-24T23:41:03Z",
+  "version": "2.3",
+  "version_code": 5,
+  "released_at": "2026-12-25T00:31:14Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "In-app APK auto-updater with What's New preview and direct background install (no browser or Play Store needed).",
+  "release_notes": "Reliable Bible Streaks, always-visible navigation bar, Yoruba/Igbo/Hausa Bibles, 466 Hymns tab, AssemblyAI listening, and downloadable transcripts.",
   "changelog": [
-    "In-app APK auto-updater: get notified inside KairoGram whenever a new version is released.",
-    "Preview What's New and download updates in the background without leaving the app or visiting the website/Play Store.",
-    "Direct in-app Android package installer integration with live download progress."
+    "Fixed Bible Streak persistence so your streak never appears and disappears across syncs or restarts.",
+    "Navigation bar now stays visible on all screen sizes instead of randomly collapsing.",
+    "Added Yoruba (YOR), Igbo (IGB), and Hausa (HAU) offline Bible translations.",
+    "Replaced Benedict chat with a full 466-Hymn Library (search, categories, audio read-aloud, copy).",
+    "Added AssemblyAI speech-to-text, smarter spoken scripture recognition, and Download Transcript (.txt)."
   ],
-  "sha256": "efbb26475067b1389a972c1417c986db8bb875d1422198f179e378b6b3b5c3f4"
+  "sha256": "baa4d2d7ce6596cf524dd0b2a1ee36820b290b38fda58fb4782b07c069d2e250"
 }
