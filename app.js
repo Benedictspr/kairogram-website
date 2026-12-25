@@ -464,4 +464,29 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     })
     .catch(() => {});
+
+  fetch('android-version.json', { cache: 'no-store' })
+    .then(r => (r.ok ? r.json() : null))
+    .then(data => {
+      if (!data) return;
+      const verEl = document.getElementById('androidWhatsNewVersion');
+      const metaEl = document.getElementById('androidWhatsNewMeta');
+      const listEl = document.getElementById('androidWhatsNewList');
+      if (verEl && data.version) verEl.textContent = `v${data.version}`;
+      if (metaEl && data.released_at) {
+        const d = new Date(data.released_at);
+        const dateStr = isNaN(d.getTime()) ? data.released_at : d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+        const grace = data.grace_period_days || 3;
+        metaEl.textContent = `Released ${dateStr} • Previous versions expire ${grace} days after release`;
+      }
+      if (listEl && Array.isArray(data.changelog) && data.changelog.length > 0) {
+        listEl.innerHTML = '';
+        data.changelog.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          listEl.appendChild(li);
+        });
+      }
+    })
+    .catch(() => {});
 });

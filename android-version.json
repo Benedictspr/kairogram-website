@@ -1,16 +1,17 @@
 {
-  "version": "2.3",
-  "version_code": 5,
-  "released_at": "2026-12-25T00:31:14Z",
+  "version": "2.4",
+  "version_code": 6,
+  "released_at": "2026-12-25T01:10:18Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Reliable Bible Streaks, always-visible navigation bar, Yoruba/Igbo/Hausa Bibles, 466 Hymns tab, AssemblyAI listening, and downloadable transcripts.",
+  "release_notes": "Consistent APK signing, AssemblyAI-only Speak page, Sing Hymn accompaniment, auto-tracked Streaks with shareable Milestone cards, locked Bible font zoom, and Interlinear toggle fix.",
   "changelog": [
-    "Fixed Bible Streak persistence so your streak never appears and disappears across syncs or restarts.",
-    "Navigation bar now stays visible on all screen sizes instead of randomly collapsing.",
-    "Added Yoruba (YOR), Igbo (IGB), and Hausa (HAU) offline Bible translations.",
-    "Replaced Benedict chat with a full 466-Hymn Library (search, categories, audio read-aloud, copy).",
-    "Added AssemblyAI speech-to-text, smarter spoken scripture recognition, and Download Transcript (.txt)."
+    "Consistent APK signing: future updates install seamlessly in-app without deleting the previous version.",
+    "Old Android versions expire 3 days after a new release so everyone stays up to date.",
+    "Speak page powered exclusively by AssemblyAI (removed Google Speech audio conflicts) with .txt transcript download.",
+    "Hymns Library: fixed category pill layout and added Sing Hymn melodic accompaniment.",
+    "Locked WebView textZoom (no more random Bible font size jumps), removed nav bar X button, and fixed Interlinear ON/OFF toggle.",
+    "Auto-tracked Streak disciplines (no manual self-ticking), shareable Milestone Achievement card, and Cloud Banner sync."
   ],
-  "sha256": "baa4d2d7ce6596cf524dd0b2a1ee36820b290b38fda58fb4782b07c069d2e250"
+  "sha256": "65a9269ddeeb627496a85a7397f32ae5f204e57c9218c055a1eedc4232fd31b3"
 }
