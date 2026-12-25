@@ -1,16 +1,16 @@
 {
-  "version": "2.5",
-  "version_code": 7,
-  "released_at": "2026-12-25T06:41:04Z",
+  "version": "2.6",
+  "version_code": 8,
+  "released_at": "2026-12-25T07:17:21Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Fixed Bible reader viewport, upgraded Speak with AssemblyAI + Hymn detection, upgraded Sing Hymn accompaniment, and added 'Can Everyone Be Saved?' study resource with illustrations.",
+  "release_notes": "Native Android microphone capture for Speak, uniform app font size & typeface, Red-Letter Words of Christ, unified top alignment across all tabs, and upgraded Settings & Streak dashboard.",
   "changelog": [
-    "Fixed Bible reader mobile viewport layout so chapters open immediately with full verses.",
-    "Speak page: reliable AssemblyAI transcription, live Bible verse detection, and automatic Hymn detection from what is being sung.",
-    "Hymns Library: upgraded Sing Hymn with audible organ/piano chords and line-by-line singing.",
-    "New Study Resource: 'Can Everyone Be Saved?' (Elder) with custom editorial illustrations under Free Online Bible Study Lessons.",
-    "Consistent APK signing & 3-day grace period for seamless in-app updates."
+    "Native Android microphone capture for the Speak page with live transcription, Bible verse detection, and Hymn detection.",
+    "Uniform app font size & typeface across the Bible reader and Settings, plus Words of Christ in red.",
+    "Consistent top header alignment across all tabs (Home, Speak, Bible, Notes, Daily, Hymns, Settings, Profile).",
+    "Upgraded Settings & Streak Dashboard (fixed Grace Shield logic, live Personal Best dates, and full chart/milestone sync).",
+    "New Study Resource: 'Can Everyone Be Saved?' (Elder) with custom editorial illustrations."
   ],
-  "sha256": "cb95bdb3773301732a479c80df883c1b5769c250a5f89b1ce4c52b9d885a52e6"
+  "sha256": "5fa2f10e625b74023d5a2df9fdbce10be9e0c71576dcd9c4e88b4bf88bdc1266"
 }
