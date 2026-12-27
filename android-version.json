@@ -1,16 +1,15 @@
 {
-  "version": "2.7",
-  "version_code": 9,
-  "released_at": "2026-12-25T20:18:06Z",
+  "version": "2.8",
+  "version_code": 10,
+  "released_at": "2026-12-25T20:46:49Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Real-time 16kHz PCM16 AudioRecord + AssemblyAI Universal-Streaming v3 WebSocket on Speak (modeled after KairoGram Desktop), with live partial/final Bible verse detection and Hymn/song lyric detection.",
+  "release_notes": "Self-healing Speak streaming (AssemblyAI v3 auto-reconnect + Groq Whisper failover), clean-slate Cloud Notes, and system/app-wide font scaling across all content.",
   "changelog": [
-    "Real-time 16kHz PCM16 AudioRecord streaming + AssemblyAI Universal-Streaming v3 WebSocket on Speak (modeled after KairoGram Desktop .exe).",
-    "Instant live partial & final transcription with Bible keyterms, live Bible verse pop-out detection, and automatic Hymn/song lyric detection.",
-    "Uniform app font size & typeface across the Bible reader and Settings, plus Red-Letter Words of Christ.",
-    "Consistent top header alignment across all tabs and upgraded Settings & Streak dashboard.",
-    "New Study Resource: 'Can Everyone Be Saved?' (Elder) with custom editorial illustrations."
+    "Self-healing Speak streaming: AssemblyAI v3 WebSocket auto-reconnect + automatic Groq Whisper failover so transcription never drops mid-service.",
+    "Clean slate Notes with automatic Cloud & Firebase backup (removed hardcoded sample notes).",
+    "System font scale & in-app typography now apply uniformly across all app content (Bible, Notes, Devotionals, Hymns, Study Guides).",
+    "Live Bible verse pop-out detection, Hymn/song lyric detection, and Red-Letter Words of Christ."
   ],
-  "sha256": "ed90ba0d777e20f8024f7c613d78aa103b6c464d88e6060f0838dfb7dcba4cbb"
+  "sha256": "cb5f3c9ec6190173530ee28ab33ea104bdc4f768919b99dda60eac22bf176baa"
 }
