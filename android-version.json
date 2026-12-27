@@ -1,15 +1,16 @@
 {
-  "version": "2.8",
-  "version_code": 10,
-  "released_at": "2026-12-25T20:46:49Z",
+  "version": "2.9",
+  "version_code": 11,
+  "released_at": "2026-12-27T22:57:00Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Self-healing Speak streaming (AssemblyAI v3 auto-reconnect + Groq Whisper failover), clean-slate Cloud Notes, and system/app-wide font scaling across all content.",
+  "release_notes": "Bible reader mobile layout fixes (removed overlapping side arrows, fixed full-height scroll & drop-cap, synced chapter breadcrumbs, instant offline search), materialized Speak controls + native transcript Downloads save, fixed nav bar after profile photo selection, and Hymns search/audio fixes.",
   "changelog": [
-    "Self-healing Speak streaming: AssemblyAI v3 WebSocket auto-reconnect + automatic Groq Whisper failover so transcription never drops mid-service.",
-    "Clean slate Notes with automatic Cloud & Firebase backup (removed hardcoded sample notes).",
-    "System font scale & in-app typography now apply uniformly across all app content (Bible, Notes, Devotionals, Hymns, Study Guides).",
-    "Live Bible verse pop-out detection, Hymn/song lyric detection, and Red-Letter Words of Christ."
+    "Bible reader mobile layout fixes: removed overlapping side arrows, fixed full-height scroll & drop-cap sizing, synced chapter breadcrumbs, and instant offline search/citation jumps.",
+    "Speak page: materialized toolbar controls (Status, Clear, Download Transcript to Downloads) + live mic pulse + AssemblyAI v3 & Groq Whisper failover.",
+    "Fixed bottom nav bar staying visible after profile photo selection.",
+    "Hymns Library: smooth search without losing keyboard focus, all categories visible, and automatic audio stop on tab switch.",
+    "Clean-slate Notes with Cloud & Firebase backup + system/app-wide font scaling."
   ],
-  "sha256": "cb5f3c9ec6190173530ee28ab33ea104bdc4f768919b99dda60eac22bf176baa"
+  "sha256": "4050c4f7f0262d182c59611327468a3952216d87c96f1e8a5125e321cd548068"
 }
