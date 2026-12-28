@@ -1,15 +1,14 @@
 {
-  "version": "2.12",
-  "version_code": 14,
-  "released_at": "2026-12-28T04:38:00Z",
+  "version": "2.13",
+  "version_code": 15,
+  "released_at": "2026-12-28T22:52:45Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Eliminated Bible reader lag, phone landscape split-screen, and blank-page compositing; locked password reveal on remembered re-login; and added native Android Fingerprint / Biometric login.",
+  "release_notes": "Fixed hidden bottom navigation bar across pages, resolved blank Bible reader layout and offline version switching, and added seamless deep-link return from emails.",
   "changelog": [
-    "Bible reader performance: removed heavy 3D DOM-cloning page flip, hoisted per-verse highlight/note lookups, and throttled scroll sync for smooth 60fps reading.",
-    "Bible reader layout: fixed phone landscape split-screen and Android WebView blank-layer compositing.",
-    "Security: prevented revealing saved/pre-populated passwords on the re-login screen.",
-    "Fingerprint Login: added native Android BiometricPrompt sign-in for remembered accounts."
+    "Navigation bar: fixed soft-keyboard and fullscreen-reading states that could leave the bottom nav bar hidden across pages.",
+    "Bible reader: fixed mobile flex-height layout so chapters always render cleanly and kept all 10 Bible versions 100% offline.",
+    "Seamless return: added Android HTTPS App Links and query deep-linking so email CTAs open directly to your last Bible chapter or target tab."
   ],
-  "sha256": "3c88ddd4291a6422ab4a32b62447158d30b9cefc50a0de89f3a62e2fad8c5531"
+  "sha256": "7b1d6deee4c947de6081b68d92f3bd569966cd9ab670e4909f467db5bb9a7653"
 }
