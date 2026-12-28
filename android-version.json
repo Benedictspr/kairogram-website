@@ -1,15 +1,15 @@
 {
-  "version": "2.11",
-  "version_code": 13,
-  "released_at": "2026-12-28T04:05:00Z",
+  "version": "2.12",
+  "version_code": 14,
+  "released_at": "2026-12-28T04:38:00Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Fixed Android WebView blank Bible verses, Smart Habit Feedback modal alignment with Threefold Cord milestone card, full note editability across all synced/local notes, and separated devotional bookmarking from My Notes.",
+  "release_notes": "Eliminated Bible reader lag, phone landscape split-screen, and blank-page compositing; locked password reveal on remembered re-login; and added native Android Fingerprint / Biometric login.",
   "changelog": [
-    "Bible reader: fixed Android WebView 3D compositing so verses always render cleanly on mobile.",
-    "Streak modal: fixed Threefold Cord milestone card placement inside the Smart Habit Feedback sheet.",
-    "Notes: fixed ID matching so all notes (local and cloud-synced) open and edit reliably.",
-    "Devotionals: bookmarking a devotional now saves to Saved Devotionals instead of creating a Note."
+    "Bible reader performance: removed heavy 3D DOM-cloning page flip, hoisted per-verse highlight/note lookups, and throttled scroll sync for smooth 60fps reading.",
+    "Bible reader layout: fixed phone landscape split-screen and Android WebView blank-layer compositing.",
+    "Security: prevented revealing saved/pre-populated passwords on the re-login screen.",
+    "Fingerprint Login: added native Android BiometricPrompt sign-in for remembered accounts."
   ],
-  "sha256": "7d467aba89d5da6bba76ec907fb86690795d2d1908209b5a0311488fd2c4625f"
+  "sha256": "3c88ddd4291a6422ab4a32b62447158d30b9cefc50a0de89f3a62e2fad8c5531"
 }
