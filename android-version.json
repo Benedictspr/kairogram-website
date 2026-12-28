@@ -1,14 +1,14 @@
 {
-  "version": "2.14",
-  "version_code": 16,
-  "released_at": "2026-12-28T23:15:08Z",
+  "version": "2.15",
+  "version_code": 17,
+  "released_at": "2026-12-28T23:59:43Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Fixed Bible chapters stuck on Opening chapter, removed Turn Back / Turn Page buttons for clean full-screen scrolling, and ensured all 10 offline Bible versions load reliably.",
+  "release_notes": "Added 811 categorized RCCG English & Sunday School hymns, clickable devotional hymns, removed duplicate Bible in 1 Year, aligned Interlinear colors with Brand Lime, and fixed Bible reader & Tasks Hub.",
   "changelog": [
-    "Bible reader: fixed offline version loading never falling through to hanging network requests and added XHR + timeout fallbacks.",
-    "Cleaner reading UI: removed Turn Back and Turn Page buttons for unobstructed scripture scrolling.",
-    "Navigation bar: guaranteed visibility across all pages and after closing keyboard or modals."
+    "Hymns Library: added 810 RCCG English hymns plus the RCCG Sunday School Hymn organized across 18 thematic categories.",
+    "Devotionals: removed duplicate Bible in 1 Year line in RCCG Open Heavens and made devotional hymns tap-to-open directly in the Hymns page.",
+    "Bible & UI Polish: fixed premature HTML shell closing, aligned Strong's Interlinear modal with Brand Lime (#D8F257), removed duplicate single-verse selection bar, and cleared hardcoded Tasks Hub counts."
   ],
-  "sha256": "5e4ce306b1b821a0c3cd7e100367cfbe1bd94bf6320429953cb9609835493408"
+  "sha256": "e47012552d997c0df20d716b6fd8d217b1af8fe8ddbbd2625a569ee363e3a0d2"
 }
