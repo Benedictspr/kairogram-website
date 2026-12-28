@@ -1,14 +1,14 @@
 {
-  "version": "2.13",
-  "version_code": 15,
-  "released_at": "2026-12-28T22:52:45Z",
+  "version": "2.14",
+  "version_code": 16,
+  "released_at": "2026-12-28T23:15:08Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Fixed hidden bottom navigation bar across pages, resolved blank Bible reader layout and offline version switching, and added seamless deep-link return from emails.",
+  "release_notes": "Fixed Bible chapters stuck on Opening chapter, removed Turn Back / Turn Page buttons for clean full-screen scrolling, and ensured all 10 offline Bible versions load reliably.",
   "changelog": [
-    "Navigation bar: fixed soft-keyboard and fullscreen-reading states that could leave the bottom nav bar hidden across pages.",
-    "Bible reader: fixed mobile flex-height layout so chapters always render cleanly and kept all 10 Bible versions 100% offline.",
-    "Seamless return: added Android HTTPS App Links and query deep-linking so email CTAs open directly to your last Bible chapter or target tab."
+    "Bible reader: fixed offline version loading never falling through to hanging network requests and added XHR + timeout fallbacks.",
+    "Cleaner reading UI: removed Turn Back and Turn Page buttons for unobstructed scripture scrolling.",
+    "Navigation bar: guaranteed visibility across all pages and after closing keyboard or modals."
   ],
-  "sha256": "7b1d6deee4c947de6081b68d92f3bd569966cd9ab670e4909f467db5bb9a7653"
+  "sha256": "5e4ce306b1b821a0c3cd7e100367cfbe1bd94bf6320429953cb9609835493408"
 }
