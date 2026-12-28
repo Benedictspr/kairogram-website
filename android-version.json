@@ -1,16 +1,15 @@
 {
-  "version": "2.9",
-  "version_code": 11,
-  "released_at": "2026-12-27T22:57:00Z",
+  "version": "2.10",
+  "version_code": 12,
+  "released_at": "2026-12-28T03:36:00Z",
   "grace_period_days": 3,
   "download_url": "https://kairogram.vercel.app/downloads/KairoGram.apk",
-  "release_notes": "Bible reader mobile layout fixes (removed overlapping side arrows, fixed full-height scroll & drop-cap, synced chapter breadcrumbs, instant offline search), materialized Speak controls + native transcript Downloads save, fixed nav bar after profile photo selection, and Hymns search/audio fixes.",
+  "release_notes": "Fixed Bible reader mobile layout (removed stacked bottom padding crushing verses, hid overlapping side turn arrows on mobile, hid redundant dark-mode page footer, and synced chapter breadcrumbs with backward/forward 3D page-turn animations).",
   "changelog": [
-    "Bible reader mobile layout fixes: removed overlapping side arrows, fixed full-height scroll & drop-cap sizing, synced chapter breadcrumbs, and instant offline search/citation jumps.",
-    "Speak page: materialized toolbar controls (Status, Clear, Download Transcript to Downloads) + live mic pulse + AssemblyAI v3 & Groq Whisper failover.",
-    "Fixed bottom nav bar staying visible after profile photo selection.",
-    "Hymns Library: smooth search without losing keyboard focus, all categories visible, and automatic audio stop on tab switch.",
-    "Clean-slate Notes with Cloud & Firebase backup + system/app-wide font scaling."
+    "Bible reader mobile layout: fixed full-height scrollable verse viewport so chapters no longer clip mid-verse.",
+    "Removed overlapping floating left/right arrow buttons on mobile portrait screens.",
+    "Fixed breadcrumb and page-turn animation sync when turning forward or backward between chapters.",
+    "Hid redundant page footer on mobile for extra reading space."
   ],
-  "sha256": "4050c4f7f0262d182c59611327468a3952216d87c96f1e8a5125e321cd548068"
+  "sha256": "1a75cf5b3b2dd7efca9905ee34a1c7b8b87c1fd431f93f5efab972c30a84ada2"
 }
